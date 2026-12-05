@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0735-asteroid-collision) |
+| [0766-toeplitz-matrix](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0766-toeplitz-matrix) |
 | [0835-image-overlap](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0835-image-overlap) |
 | [0846-hand-of-straights](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0846-hand-of-straights) |
 | [0877-stone-game](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0877-stone-game) |
@@ -732,6 +733,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0733-flood-fill) |
+| [0766-toeplitz-matrix](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0766-toeplitz-matrix) |
 | [0835-image-overlap](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0835-image-overlap) |
 | [1020-number-of-enclaves](https://github.com/Aman123-so/Leetcode-Ques/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Aman123-so/Leetcode-Ques/tree/master/1254-number-of-closed-islands) |
