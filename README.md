@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0039-combination-sum) |
 | [0045-jump-game-ii](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0045-jump-game-ii) |
+| [0049-group-anagrams](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0066-plus-one) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0049-group-anagrams](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0073-set-matrix-zeroes) |
 | [0138-copy-list-with-random-pointer](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0142-linked-list-cycle-ii) |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0205-isomorphic-strings) |
 | [0316-remove-duplicate-letters](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0316-remove-duplicate-letters) |
@@ -633,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0147-insertion-sort-list) |
 | [0169-majority-element](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0169-majority-element) |
