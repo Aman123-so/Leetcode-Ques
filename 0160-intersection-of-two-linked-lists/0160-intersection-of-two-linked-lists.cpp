@@ -31,7 +31,7 @@ public:
             }
         }
     
-        return curr1;
+        return curr2;
         
         }
     
