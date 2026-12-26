@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0213-house-robber-ii) |
 | [0260-single-number-iii](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0303-range-sum-query-immutable) |
 | [0334-increasing-triplet-subsequence](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0334-increasing-triplet-subsequence) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0205-isomorphic-strings) |
+| [0268-missing-number](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0383-ransom-note) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0371-sum-of-two-integers) |
 | [0645-set-mismatch](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0645-set-mismatch) |
@@ -377,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -533,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0371-sum-of-two-integers) |
@@ -649,6 +654,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Aman123-so/Leetcode-Ques/tree/master/0451-sort-characters-by-frequency) |
